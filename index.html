@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>NUVY × GL 웨딩 안내</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=Hahmlet:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  /*
+    Look concepts considered:
+    1. A linen-and-ivory wedding invitation booklet resting on a warm marble reception table (chosen — matches GL웨딩 신랑·신부 공식 제휴 안내).
+    2. A glossy dark-room film strip wall with perforated black edges.
+    3. A sage-green floral menu card pinned with a wax seal.
+    Chosen: Warm ivory silk ground (#FAF7F2) with espresso ink (#2B2420), champagne gold rules (#C2A26E),
+    editorial serif display (Bodoni Moda / Hahmlet), and framed print spacing.
+  */
+  :root {
+    --bg: #FAF7F2;
+    --surface: #FFFFFF;
+    --surface-soft: #F3EDE3;
+    --ink: #2B2420;
+    --muted: #6C6057;
+    --gold: #A9864D;
+    --gold-line: #E0D5C3;
+    --cta-bg: #2B2420;
+    --cta-ink: #FAF7F2;
+    --radius: 18px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.65;
+    padding-bottom: calc(112px + env(safe-area-inset-bottom));
+    overflow-x: hidden;
+  }
+
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 22px;
+  }
+
+  .hero {
+    padding: 44px 0 34px;
+    text-align: center;
+    border-bottom: 1px solid var(--gold-line);
+  }
+
+  .brand-lockup {
+    font-family: "Bodoni Moda", "Hahmlet", Georgia, serif;
+    font-size: clamp(22px, 5vw, 32px);
+    letter-spacing: 0.08em;
+    font-weight: 500;
+    color: var(--ink);
+    margin-bottom: 18px;
+  }
+
+  .brand-lockup span {
+    color: var(--gold);
+    margin: 0 6px;
+    font-style: italic;
+  }
+
+  .hero h1 {
+    font-family: "Hahmlet", "Pretendard", serif;
+    font-size: clamp(25px, 6.2vw, 37px);
+    font-weight: 500;
+    line-height: 1.38;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+    word-break: keep-all;
+  }
+
+  .hero-subline {
+    font-size: clamp(16px, 3.8vw, 19px);
+    color: var(--gold);
+    font-weight: 500;
+    margin-bottom: 16px;
+    word-break: keep-all;
+  }
+
+  .hero-note {
+    font-size: 14.5px;
+    color: var(--muted);
+    max-width: 500px;
+    margin: 0 auto 22px;
+    word-break: keep-all;
+  }
+
+  .hero-meta {
+    display: inline-block;
+    padding: 7px 16px;
+    border: 1px solid var(--gold-line);
+    border-radius: 999px;
+    background: var(--surface);
+    font-size: 13px;
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .section {
+    padding: 40px 0;
+    border-bottom: 1px solid var(--gold-line);
+  }
+
+  .section:last-of-type {
+    border-bottom: none;
+  }
+
+  .section-title {
+    font-family: "Hahmlet", "Pretendard", serif;
+    font-size: clamp(20px, 4.6vw, 25px);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+    text-align: center;
+    word-break: keep-all;
+  }
+
+  .section-sub {
+    font-size: 14px;
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 24px;
+    word-break: keep-all;
+  }
+
+  .gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  @media (min-width: 620px) {
+    .gallery {
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+  }
+
+  .photo-card {
+    background: var(--surface);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .photo-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+  }
+
+  .photo-caption {
+    padding: 13px 14px;
+    text-align: center;
+  }
+
+  .photo-caption strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+
+  .photo-caption span {
+    font-size: 12.5px;
+    color: var(--muted);
+    word-break: keep-all;
+  }
+
+  .hall-note {
+    margin-top: 16px;
+    text-align: center;
+    font-size: 13.5px;
+    color: var(--muted);
+    background: var(--surface-soft);
+    border-radius: 12px;
+    padding: 11px 14px;
+    word-break: keep-all;
+  }
+
+  /* Frame showcase */
+  .frame-card {
+    background: var(--surface);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius);
+    padding: 14px;
+  }
+
+  .frame-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+  }
+
+  /* Operation video */
+  .video-card {
+    background: var(--surface);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius);
+    padding: 10px;
+    margin-bottom: 18px;
+  }
+
+  .video-card video {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+    background: #1a1613;
+  }
+
+  /* Guestbook feature */
+  .guestbook-card {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    background: var(--surface);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    align-items: center;
+  }
+
+  @media (min-width: 620px) {
+    .guestbook-card {
+      grid-template-columns: 240px 1fr;
+      gap: 0;
+    }
+  }
+
+  .guestbook-card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+  }
+
+  .guestbook-copy {
+    padding: 0 22px 24px;
+  }
+
+  @media (min-width: 620px) {
+    .guestbook-copy {
+      padding: 26px 28px;
+    }
+  }
+
+  .guestbook-copy h3 {
+    font-family: "Hahmlet", "Pretendard", serif;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: var(--ink);
+    word-break: keep-all;
+  }
+
+  .guestbook-copy p {
+    font-size: 14.5px;
+    color: var(--muted);
+    line-height: 1.75;
+    word-break: keep-all;
+    margin-bottom: 12px;
+  }
+
+  .guestbook-tag {
+    display: inline-block;
+    font-size: 12.5px;
+    color: var(--gold);
+    background: var(--surface-soft);
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-weight: 500;
+  }
+
+  /* Steps */
+  .steps {
+    display: grid;
+    gap: 12px;
+  }
+
+  @media (min-width: 620px) {
+    .steps {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .step-item {
+    background: var(--surface);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+  }
+
+  .step-num {
+    font-family: "Bodoni Moda", Georgia, serif;
+    font-size: 24px;
+    color: var(--gold);
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+
+  .step-item h3 {
+    font-size: 15.5px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    word-break: keep-all;
+  }
+
+  .step-item p {
+    font-size: 13.5px;
+    color: var(--muted);
+    word-break: keep-all;
+  }
+
+  /* Quotes / Review links */
+  .quotes {
+    display: grid;
+    gap: 12px;
+  }
+
+  @media (min-width: 620px) {
+    .quotes {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  .review-link-card {
+    display: block;
+    text-decoration: none;
+    background: var(--surface);
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius);
+    padding: 20px 18px;
+    transition: transform 0.14s ease, border-color 0.14s ease;
+  }
+
+  .review-link-card:active {
+    transform: scale(0.98);
+    border-color: var(--gold);
+  }
+
+  .review-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--gold);
+    background: var(--surface-soft);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+
+  .review-link-card strong {
+    display: block;
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 4px;
+    word-break: keep-all;
+  }
+
+  .review-link-card span {
+    font-size: 13px;
+    color: var(--muted);
+    word-break: keep-all;
+  }
+
+  .review-disclaimer {
+    margin-top: 12px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+
+  /* Pricing */
+  .price-box {
+    background: var(--surface);
+    border: 1.5px solid var(--gold);
+    border-radius: 22px;
+    padding: 30px 22px;
+    text-align: center;
+  }
+
+  .price-label {
+    font-size: 13.5px;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  .price-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 8px;
+  }
+
+  .price-orig {
+    font-size: 18px;
+    color: var(--muted);
+    text-decoration: line-through;
+  }
+
+  .price-now {
+    font-family: "Bodoni Moda", "Hahmlet", serif;
+    font-size: clamp(32px, 8vw, 44px);
+    font-weight: 600;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }
+
+  .price-note {
+    font-size: 13.5px;
+    color: var(--muted);
+    margin-bottom: 20px;
+  }
+
+  .assurance {
+    background: var(--surface-soft);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 22px;
+  }
+
+  .assurance strong {
+    display: block;
+    font-size: 15.5px;
+    color: var(--ink);
+    margin-bottom: 4px;
+    word-break: keep-all;
+  }
+
+  .assurance span {
+    font-size: 13.5px;
+    color: var(--muted);
+    word-break: keep-all;
+  }
+
+  .cta-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    max-width: 360px;
+    min-height: 54px;
+    padding: 14px 24px;
+    background: var(--cta-bg);
+    color: var(--cta-ink);
+    text-decoration: none;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    transition: transform 0.14s ease, opacity 0.14s ease;
+  }
+
+  .cta-btn:active {
+    transform: scale(0.98);
+    opacity: 0.9;
+  }
+
+  .ig-link {
+    display: inline-block;
+    margin-top: 14px;
+    font-size: 13.5px;
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold-line);
+    padding-bottom: 2px;
+  }
+
+  footer {
+    padding: 26px 0 18px;
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--muted);
+    line-height: 1.8;
+  }
+
+  .sticky-cta {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(250, 247, 242, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-top: 1px solid var(--gold-line);
+    padding: 12px 20px calc(12px + env(safe-area-inset-bottom));
+    display: flex;
+    justify-content: center;
+    z-index: 20;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="brand-lockup">NUVY <span>×</span> GL WEDDING</div>
+      <h1>GL웨딩 고객님,<br>날짜부터 먼저 챙겨 두세요.</h1>
+      <p class="hero-subline">인기 예식 타임은 먼저 채워집니다.</p>
+      <p class="hero-note">
+        홀도, 함께 일하는 분들도 좋아서 유독 애정 가는 공간이에요.<br>
+        그래서 GL웨딩 신부님들을 가장 먼저 챙겨 드리고 싶습니다.
+      </p>
+      <div class="hero-meta">GL웨딩 공식 제휴 업체 · 시간대별 한정 운영</div>
+    </header>
+
+    <section class="section">
+      <h2 class="section-title">우리의 순간을 누비다</h2>
+      <p class="section-sub">하객에게는 한 장의 사진을, 두 분에게는 그날의 기록을 남깁니다.</p>
+      <div class="gallery">
+        <figure class="photo-card">
+          <img src="couple_smile.jpg" alt="신랑 신부 포토부스 촬영 순간">
+          <figcaption class="photo-caption">
+            <strong>입장 전, 둘만의 한 컷</strong>
+            <span>스튜디오처럼 선명한 DSLR 촬영</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="booth_setup.jpg" alt="화이트 셔링 백월과 원목 우드 포토부스 세팅">
+          <figcaption class="photo-caption">
+            <strong>화이트 셔링 백월</strong>
+            <span>기본 제공 원목 우드 부스 · 플라워 세팅 가능</span>
+          </figcaption>
+        </figure>
+        <figure class="photo-card">
+          <img src="guestbook_nuvy.jpg" alt="NUVY wedding 바인더 방명록과 화이트 4컷 액자">
+          <figcaption class="photo-caption">
+            <strong>바인더 방명록 &amp; 액자</strong>
+            <span>하객 사진과 축하 메시지가 담긴 한 권</span>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="hall-note">
+        GL <strong>그랜드 홀 · 가든 홀</strong> 모두 로비 분위기와 동선에 맞춰 세팅됩니다.
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">두 분만을 위한 1:1 맞춤 프레임</h2>
+      <p class="section-sub">예식의 분위기와 취향에 맞춰 신랑·신부 화보로 제작해 드립니다.</p>
+      <div class="frame-card">
+        <img src="frame.jpg" alt="누비포토 웨딩 맞춤 프레임 예시">
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">예식 당일 운영 흐름</h2>
+      <p class="section-sub">운영 시간 90분 (예식 1시간 전 ~ 30분 후) · 현장 설치 및 철거 포함</p>
+      <div class="video-card">
+        <img src="guest_video.webp" alt="누비포토 웨딩 현장 운영 모습" style="width:100%; height:auto; border-radius:12px; display:block;">
+      </div>
+      <div class="steps">
+        <article class="step-item">
+          <div class="step-num">01</div>
+          <h3>예식 전 · 1:1 프레임 제작</h3>
+          <p>두 분의 웨딩 화보와 취향에 맞춘 전용 프레임과 메인화면을 제작합니다.</p>
+        </article>
+        <article class="step-item">
+          <div class="step-num">02</div>
+          <h3>예식 1시간 전 · 설치 및 디렉팅</h3>
+          <p>원목 우드 부스와 셔링 백월을 세팅하고 현장 스태프가 촬영을 안내합니다.</p>
+        </article>
+        <article class="step-item">
+          <div class="step-num">03</div>
+          <h3>종료 후 · 방명록 &amp; QR 3종</h3>
+          <p>무제한 인화와 바인더 방명록, 원본·프레임·영상 QR을 모두 전해드립니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">GL웨딩 실제 현장 후기</h2>
+      <p class="section-sub">그랜드 홀과 가든 홀에서 진행한 실제 이야기를 확인해 보세요.</p>
+      <div class="quotes">
+        <a class="review-link-card" href="https://blog.naver.com/yyannnnng_/224471297035" target="_blank" rel="noopener">
+          <div class="review-badge">그랜드 홀 · 신부님 후기</div>
+          <strong>GL 그랜드홀 본식 찐 후기 →</strong>
+          <span>“그날 소비한 것 중 가장 마음에 든다고…”</span>
+        </a>
+        <a class="review-link-card" href="https://blog.naver.com/nuvyphoto/224479197588" target="_blank" rel="noopener">
+          <div class="review-badge">가든 홀 · 현장 스케치</div>
+          <strong>GL 가든홀 설치 &amp; 진행 기록 →</strong>
+          <span>입장 동선·포토테이블 배치까지 한눈에 보기</span>
+        </a>
+      </div>
+      <p class="review-disclaimer">※ 이전 예식 기록으로 현재 GL 제휴 구성과 일부 다를 수 있어요.</p>
+    </section>
+
+    <section class="section" id="reserve">
+      <div class="price-box">
+        <div class="price-label">GL웨딩 공식 제휴 혜택가</div>
+        <div class="price-row">
+          <span class="price-orig">590,000원</span>
+          <span class="price-now">500,000원</span>
+        </div>
+        <p class="price-note">공식 정상가 대비 9만 원 제휴 혜택 적용</p>
+
+        <div class="assurance">
+          <strong>예식 3개월 전까지 취소 시 100% 전액 환불</strong>
+          <span>아직 고민 중이셔도 부담 없이, 내 예식 날짜부터 안전하게 확보해 두세요.</span>
+        </div>
+
+        <a class="cta-btn" href="https://open.kakao.com/o/s4aXFMvi" target="_blank" rel="noopener">내 예식 날짜 가능 여부 확인하기</a>
+        <br>
+        <a class="ig-link" href="https://www.instagram.com/nuvy.photo/" target="_blank" rel="noopener">인스타그램 @nuvy.photo 더 보기 →</a>
+      </div>
+    </section>
+
+    <footer>
+      누비포토(NUVY) · 대표 이경민 · 010-9269-2591<br>
+      부산·경남 프리미엄 웨딩 포토부스
+    </footer>
+  </div>
+
+  <div class="sticky-cta">
+    <a class="cta-btn" href="https://open.kakao.com/o/s4aXFMvi" target="_blank" rel="noopener">내 예식 날짜 가능 여부 확인하기</a>
+  </div>
+</body>
+</html>
